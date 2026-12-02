@@ -1,8 +1,8 @@
-# ZAF Tech Node Agent v1.9.10 for Windows
+# ZAF Tech Node Agent v2.0.0 for Windows
 
 ## Install
 
-1. Download `ZAF-Tech-Node-Agent-v1.9.10-Setup.exe` from [Releases](https://github.com/zaffzuff/ZAF-Tech-Public/releases/latest).
+1. Download `ZAF-Tech-Node-Agent-v2.0.0-Setup.exe` from [Releases](https://github.com/zaffzuff/ZAF-Tech-Public/releases/latest).
 2. Run the installer on your Windows x64 computer. Review the optional Windows-startup and launch selections.
 3. With your own Pi Node/Docker installation running, open [ZAF Tech](https://zaf-tech.vercel.app) and select **Node → Docker**.
 
@@ -13,7 +13,7 @@ The installer includes the tray application and its worker. It is not code-signe
 Download `ZAF-TECH-Node-Connector-SHA256SUMS.txt` from the same release. In PowerShell, run:
 
 ```powershell
-Get-FileHash .\ZAF-Tech-Node-Agent-v1.9.10-Setup.exe -Algorithm SHA256
+Get-FileHash .\ZAF-Tech-Node-Agent-v2.0.0-Setup.exe -Algorithm SHA256
 ```
 
 Compare the hash with the installer entry in the checksum file. A matching hash verifies file integrity; it is not a substitute for a code-signing certificate.
@@ -58,13 +58,13 @@ Legacy executable names and the API identifier `zaf-node-connector` remain inten
 
 The fixed read-only /system endpoint reports Docker versions, system capacity and container inventory. Environment values, mounts, command lines, host paths and raw container IDs are excluded. This supports the Docker panel of the separate SoloHost app. Existing ZAF Tech clients remain compatible.
 
-## Node → Docker (v1.9.10)
+## Node → Docker (v2.0.0)
 
 - Select a running or stopped Pi Node candidate; unrelated containers are excluded from this screen.
 - Docker Desktop and Engine versions are labeled separately. CPU 100% means one core; memory limits and cumulative disk/network totals retain their units.
 - Docker health and observed ledger progression are separate. Two timestamped readings from the same container start are needed to establish movement.
 - Events use Docker-retained data from 24 hours, up to 50 records. This is not a complete event history.
 - Logs are explicit opt-in, at most 80 lines from 24 hours, masked locally with bounded time/output. Review diagnostics locally before sharing; masking is best effort. Local logs are not sent to Vercel.
-- The existing local API, installation identity and history remain compatible. An old Agent can still serve existing screens; Docker details require 1.9.10 or later.
+- The existing local API, installation identity and history remain compatible. An old Agent can still serve existing screens; Docker details require 2.0.0 or later.
 
-**Türkçe:** Yeni Docker ayrıntıları için Agent 1.9.10 veya üstü gerekir. Node → Docker içinde kendi Pi Node konteynerinizi seçebilir, Docker/WSL ve kaynak bilgilerini inceleyebilirsiniz. Loglar yalnızca isteğinizle yerelde okunup maskelenir; paylaşmadan önce kontrol edin. Pi Node ve Docker yeniden başlatılmaz.
+**Türkçe:** Yeni Docker ayrıntıları için Agent 2.0.0 veya üstü gerekir. Node → Docker içinde kendi Pi Node konteynerinizi seçebilir, Docker/WSL ve kaynak bilgilerini inceleyebilirsiniz. Loglar yalnızca isteğinizle yerelde okunup maskelenir; paylaşmadan önce kontrol edin. Pi Node ve Docker yeniden başlatılmaz.
